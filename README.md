@@ -6,7 +6,7 @@ This project demonstrates the integration of Deep Learning, FastAPI microservice
 
 ---
 
-# Project Overview
+# 🚀 Project Overview
 
 The platform allows users to:
 
@@ -22,7 +22,7 @@ The application simulates a scalable AI inference platform used in medical imagi
 
 ---
 
-# Supported GAN Pipelines
+# 🧠 Supported GAN Pipelines
 
 - MRI GAN
 - CT Scan GAN
@@ -33,7 +33,7 @@ Each model dynamically changes the visualization style and AI analysis pipeline 
 
 ---
 
-# Tech Stack
+# 🛠️ Tech Stack
 
 ## Frontend
 
@@ -60,7 +60,7 @@ Each model dynamically changes the visualization style and AI analysis pipeline 
 
 ---
 
-# Key Features
+# ✨ Key Features
 
 - JWT Authentication System
 - Real-time GAN Inference
@@ -74,25 +74,78 @@ Each model dynamically changes the visualization style and AI analysis pipeline 
 
 ---
 
-# System Architecture
+# 🏗️ System Architecture
 
-Frontend (React)
-↓
-FastAPI Backend
-↓
-PyTorch GAN Inference
-↓
-MongoDB Atlas Storage
+![System Architecture](screenshots/system-architecture.png)
 
 ---
 
-# Installation
+# 📦 Installation
 
 ## Clone Repository
 
 ```bash
 git clone https://github.com/Himeshengu/MedGAN-Studio-Distributed-GAN-Inference-Synthetic-Medical-Imaging-System.git
+
 cd MedGAN-Studio-Distributed-GAN-Inference-Synthetic-Medical-Imaging-System
+```
+
+---
+
+# ⚙️ Backend Setup
+
+```bash
+cd backend
+
+pip3 install -r requirements.txt
+
+python3 -m uvicorn main:app --reload
+```
+
+Backend runs on:
+
+```bash
+http://127.0.0.1:8000
+```
+
+---
+
+# 💻 Frontend Setup
+
+```bash
+cd frontend
+
+npm install
+
+npm start
+```
+
+Frontend runs on:
+
+```bash
+http://localhost:3000
+```
+
+---
+
+# 🔍 API Health Endpoint
+
+```bash
+GET /health
+```
+
+Example Response:
+
+```json
+{
+  "backend": "online",
+  "mongodb": "connected",
+  "model": "loaded"
+}
+```
+
+---
+
 # 📸 Application Preview
 
 ## 🔐 Authentication System
@@ -119,7 +172,54 @@ cd MedGAN-Studio-Distributed-GAN-Inference-Synthetic-Medical-Imaging-System
 
 ---
 
-## 📊 Analytics & Generation History
+## 📊 Generation Analytics & History
 
 ![Analytics](screenshots/analytics-history.png)
-```
+
+---
+
+# 📈 System Metrics
+
+The dashboard provides:
+
+- Real-time inference latency
+- Confidence analysis
+- Generation statistics
+- Medical imaging analytics
+- Historical generation tracking
+
+---
+
+# 🔮 Future Improvements
+
+- Real GAN model training integration
+- Docker containerization
+- Kubernetes deployment
+- AWS EC2 hosting
+- CI/CD automation
+- Medical dataset integration
+- Advanced export/report generation
+- Multi-user collaboration support
+
+---
+
+# ⚠️ Disclaimer
+
+This platform is intended for:
+
+- Research
+- Educational purposes
+- AI experimentation
+
+It is NOT intended for clinical diagnosis or real medical decision-making.
+
+---
+
+# 👨‍💻 Author
+
+Himesh Engu
+
+Master's in Computer Science  
+Northern Arizona University
+
+---
