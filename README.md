@@ -215,11 +215,3 @@ It is NOT intended for clinical diagnosis or real medical decision-making.
 
 ---
 
-# 👨‍💻 Author
-
-Himesh Engu
-
-Master's in Computer Science  
-Northern Arizona University
-
----
